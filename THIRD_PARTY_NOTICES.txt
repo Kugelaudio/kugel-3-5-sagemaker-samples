@@ -1,5 +1,5 @@
 THIRD-PARTY SOFTWARE NOTICES
-docker.io/kugelaudio/tts@sha256:1895cb5a369bc0e7c0224b1094a9218d3782cf974074a6dfacddc4a6b9946df0
+docker.io/kugelaudio/tts@sha256:758c5678c9ba5b5c8bbdab5ec96f4e49a8da888486a23b339c204c7a20b33ad5
 
 This KugelAudio release contains the third-party software listed below, each under its own
 licence. KugelAudio's own software is licensed to you under your KugelAudio agreement and is not
@@ -24,7 +24,7 @@ NVIDIA driver libraries, version 580.65.06: NVIDIA driver licence, text T0002.
 Source code
 -----------
 The components below come with source code. The archives are release assets of the repository that
-holds this file, under the tag sources-1895cb5a; SOURCES.md there gives each file, its origin and
+holds this file, under the tag sources-758c5678; SOURCES.md there gives each file, its origin and
 its SHA-256. Components that are pure Python are their own source in the image.
 
   acl (Ubuntu source of libacl1) 2.3.1-1
@@ -1994,9 +1994,9 @@ py-cpuinfo 9.0.0
     Licence: MIT
     Package: pkg:pypi/py-cpuinfo@9.0.0
     Texts:   T0356
-pyarrow 25.0.1
+pyarrow 26.0.1
     Licence: Apache-2.0
-    Package: pkg:pypi/pyarrow@25.0.1
+    Package: pkg:pypi/pyarrow@26.0.1
     Texts:   T0357, T0358
 pybase64 1.6.0
     Licence: BSD-2-Clause AND (Apache-2.0 OR MIT)
@@ -57746,48 +57746,6 @@ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
 THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
---------------------------------------------------------------------------------
-
-The files in cpp/src/arrow/vendored/uriparser/ have the following license
-(BSD 3-Clause License)
-
-uriparser - RFC 3986 URI parsing library
-
-Copyright (C) 2007, Weijia Song <songweijia@gmail.com>
-Copyright (C) 2007, Sebastian Pipping <sebastian@pipping.org>
-All rights reserved.
-
-Redistribution  and use in source and binary forms, with or without
-modification,  are permitted provided that the following conditions
-are met:
-
-    * Redistributions   of  source  code  must  retain  the   above
-      copyright  notice, this list of conditions and the  following
-      disclaimer.
-
-    * Redistributions  in  binary  form must  reproduce  the  above
-      copyright  notice, this list of conditions and the  following
-      disclaimer   in  the  documentation  and/or  other  materials
-      provided with the distribution.
-
-    * Neither  the name of the <ORGANIZATION> nor the names of  its
-      contributors  may  be  used to endorse  or  promote  products
-      derived  from  this software without specific  prior  written
-      permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-"AS  IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT  NOT
-LIMITED  TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND  FITNESS
-FOR  A  PARTICULAR  PURPOSE ARE DISCLAIMED. IN NO EVENT  SHALL  THE
-COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
-INCIDENTAL,    SPECIAL,   EXEMPLARY,   OR   CONSEQUENTIAL   DAMAGES
-(INCLUDING,  BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES;  LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
-HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
-STRICT  LIABILITY,  OR  TORT (INCLUDING  NEGLIGENCE  OR  OTHERWISE)
-ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED
-OF THE POSSIBILITY OF SUCH DAMAGE.
 
 --------------------------------------------------------------------------------
 
